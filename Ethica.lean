@@ -16,6 +16,11 @@ import Ethica.Pars1.ModalForm
 import Ethica.Pars1.Models.MultiWorld
 import Ethica.Pars1.Models.Counterexamples
 
+-- Subsequent philosophical & kernel analysis (multi-sorted cure, Attribute Collapse, Prop. XI)
+import Ethica.Analysis.AttributeCollapse
+import Ethica.Analysis.MultiSorted
+import Ethica.Analysis.Prop11
+
 -- Future Pars (stubs):
 -- import Ethica.Pars2.Definitions   -- De natura et origine mentis
 -- import Ethica.Pars3.Definitions   -- De origine et natura affectuum
